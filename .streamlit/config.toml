@@ -1,0 +1,8 @@
+[theme]
+# Chicago parks / nature greens
+primaryColor = "#2d6a4f"
+backgroundColor = "#f7fbf8"
+secondaryBackgroundColor = "#ecf4ef"
+textColor = "#1a2e1f"
+linkColor = "#40916c"
+font = "sans serif"
